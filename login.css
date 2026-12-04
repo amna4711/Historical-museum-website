@@ -213,6 +213,7 @@ body {
 .options input {
     accent-color: #d9a34f;
     vertical-align: middle;
+     margin: 12px 5px;
 }
 .options a {
     text-decoration: none;
@@ -328,6 +329,13 @@ button:hover {
     font-size: 9px;
     letter-spacing: 4px;
     margin-top: 8px;
+}
+.signup-tab-a {
+    text-decoration: none;
+    color: #e9c27c;
+    font-size: 10px;
+    transition: 0.4s;
+
 }
 /*animations */
 @keyframes backgroundAppear {

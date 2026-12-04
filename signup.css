@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #100903;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/*main background */
+.main {
+    width: 94%;
+    min-height: 100vh;
+    margin: auto;
+    overflow: hidden;
+    border: 1px solid #79501f;
+    border-radius: 20px;
+    background-image: linear-gradient(rgba(15, 8, 2, 0.25), rgba(15, 8, 2, 0.35)), url("image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: backgroundAppear 1.5s ease;
+}
+
+/* navbar */
+.navbar {
+    width: 100%;
+    min-height: 65px;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(15, 8, 2, 0.55);
+    border-bottom: 1px solid rgba(201, 145, 61, 0.3);
+    animation: slideDown 1s ease;
+}
+
+/* .logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #eac27c;
+}
+
+.logo span {
+    font-size: 32px;
+}
+
+.logo h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+}
+
+/* navigation */
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #e7c58e;
+    font-size: 11px;
+    transition: 0.4s;
+}
+
+.navbar nav a:hover {
+    color: white;
+    text-shadow: 0 0 12px #ffc45d;
+}
+
+/* back home */
+.back-home {
+    padding: 8px 16px;
+    border: 1px solid #a77b39;
+    border-radius: 25px;
+    color: #eac27c;
+    text-decoration: none;
+    font-size: 10px;
+    transition: 0.4s;
+}
+
+.back-home:hover {
+    text-box: 0 0 15px #d99e49;
+    background-color: #d99e49;
+    color: white;
+    border-radius: 25px;
+}
+
+/* heading */
+.heading {
+    text-align: center;
+    padding-top: 25px;
+    animation: fadeUp 1.4s ease;
+}
+
+.hourglass {
+    color: #e6b55f;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.heading p {
+    color: #e9d2a9;
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-bottom: 5px;
+}
+
+.heading h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 40px;
+    color: #f1ce91;
+    text-shadow: 0 0 15px rgba(225, 158, 69, 0.4);
+}
+
+.line {
+    width: 300px;
+    max-width: 80%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e4ac59, transparent);
+    margin: 8px auto;
+}
+
+.heading h5 {
+    color: #e9d2a9;
+    font-size: 10px;
+    font-weight: 300;
+}
+
+/* login tabs */
+.tabs {
+    display: flex;
+    width: 310px;
+    max-width: 90%;
+    height: 45px;
+    margin: 20px auto 0;
+    background-color: rgba(29, 16, 7, 0.95);
+    border: 1px solid #c18a43;
+    border-radius: 10px 10px 0 0;
+}
+
+.tabs a {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e9c27c;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.4s;
+}
+
+.tabs a:hover {
+    background-color: #63401d;
+    color: white;
+    border-radius: 10px 10px 0 0;
+}
+
+/*login form */
+.signup-form {
+    width: 310px;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 20px 22px;
+    background-color: rgba(29, 16, 7, 0.95);
+    border: 1px solid #c18a43;
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 0 15px rgba(224, 158, 67, 0.35), inset 0 0 15px rgba(206, 146, 63, 0.08);
+    animation: cardAppear 1.5s ease;
+}
+
+.signup-form h2 {
+    font-family: 'Cinzel', serif;
+    color: #f1ce91;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/* input box */
+.input-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 35px;
+    gap: 10px;
+    padding: 0 10px;
+    margin-bottom: 10px;
+    background-color: rgba(44, 27, 13, 0.8);
+    border: 1px solid #79552d;
+    border-radius: 6px;
+    transition: 0.4s;
+}
+
+.input-box:hover {
+    border-color: #edbd68;
+    box-shadow: 0 0 10px rgba(232, 182, 94, 0.3);
+}
+
+.input-box span {
+    color: #d8a653;
+    font-size: 13px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+}
+
+.input-box input::placeholder {
+    color: #a99980;
+}
+
+/*option */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+    font-size: 8px;
+    color: #cbb996;
+}
+
+.options input {
+    accent-color: #d9a34f;
+    vertical-align: middle;
+     margin: 12px 5px;
+
+}
+
+/*signup button*/
+button {
+    width: 100%;
+    height: 36px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #c48135, #f4c77b, #bd782e);
+    background-size: 200% 100%;
+    color: #261506;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-position: right;
+    box-shadow: 0 0 20px #d69c4d;
+}
+
+/*or section */
+.or {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    color: #bca47e;
+    font-size: 9px;
+}
+
+.or span {
+    width: 40%;
+    height: 1px;
+    background-color: #684a29;
+}
+
+/*social icons */
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.social a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 27px;
+    height: 27px;
+    background-color: #f2e5cf;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.4s;
+}
+
+.social a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #dca34f;
+}
+
+.google {
+    color: #4285f4;
+}
+
+.facebook {
+    color: #1877f2;
+}
+
+.apple {
+    color: black;
+}
+
+/*account */
+.account {
+    text-align: center;
+    color: #cbb996;
+    font-size: 9px;
+    margin-top: 15px;
+}
+
+.account label {
+    color: #efbd68;
+    cursor: pointer;
+    margin-left: 3px;
+    transition: 0.3s;
+}
+
+.account label:hover {
+    color: white;
+}
+
+/*bottom tagline */
+.bottom {
+    text-align: center;
+    margin: 15px auto 25px;
+    width: 300px;
+    max-width: 90%;
+}
+
+.bottom-line {
+    display: inline-block;
+    width: 40%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #b88943);
+    vertical-align: middle;
+}
+
+.bottom span {
+    color: #e9b75d;
+    font-size: 18px;
+    margin: 0 10px;
+}
+
+.bottom p {
+    color: #e7bd75;
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+.login-tab-a {
+    text-decoration: none;
+    color: #e9c27c;
+    font-size: 10px;
+    transition: 0.4s;
+}
+/*animations */
+@keyframes backgroundAppear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(45px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
