@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Museum</title>
+    <link rel="stylesheet" href="explore.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+<body>
+     <!-- main background -->
+    <section class="main">
+         <!-- navbar -->
+        <header class="navbar">
+            <div class="logo">
+                <span><i class="fa-solid fa-building-columns"></i></span>
+                <div>
+                    <h2>HISTORICAL <br> MUSEUM</h2>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+                <a href="explore.html" class="active"><i class="fa-solid fa-globe"></i> Explore</a>
+                <a href="history.html"><i class="fa-solid fa-book-open"></i> History</a>
+                <a href="gallery.html"><i class="fa-regular fa-image"></i> Gallery</a>
+                <a href="contact.html"><i class="fa-regular fa-envelope"></i> Contact</a>
+            </nav>
+                <i class="fa-solid fa-magnifying-glass" id="glass"></i>                    
+            <div class="nav-buttons">
+                <a href="login.html" class="login">Login</a>
+                <a href="signup.html" class="signup">Sign Up</a>
+            </div>        
+        </header>
+        <!-- hero section -->
+         <div class="hero">
+            <p class="small-heading">DISCOVER THE WORLD'S HERITAGE</p>
+            <h1>EXPLORE THE <span>WORLD HISTORY</span></h1>
+            <div class="line"></div>
+            <p class="desc">Travel across different civilizations and discover the remarkable stories, cultures, monuments and achievements that shaped human history.</p>
+            <a href="#civilizations" class="explore-btn">Start Exploring ↓</a>          
+        </div>
+    </section>    
+    <!--historical destination -->
+    <section class="destinations">
+      <!--category -->
+      <div class="categories">
+            <a href="#all" class="category active"> All</a>
+            <a href="#egypt" class="category"><i class="iconoir-triangle"></i> Ancient Egypt</a>
+            <a href="#greece" class="category"><i class="fa-solid fa-landmark"></i> Ancient Greece</a>
+            <a href="#rome" class="category"><i class="fa-solid fa-monument"></i> Roman Empire</a>
+            <a href="#islamic" class="category"><i class="fa-regular fa-moon"></i> Islamic Civilization</a>
+            <a href="#mughal" class="category"><i class="fa-solid fa-mosque"></i> Mughal Empire</a>
+            <a href="#medieval" class="category"><i class="fa-solid fa-chess-rook"></i>Medieval Europe</a>
+            <a href="#more" class="category">More  <i class="fa-solid fa-chevron-down"></i> </a>
+        </div>
+       <!-- history cards -->
+       <div class="des-cards" id="all">
+            <div class="des-card" id="egypt">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUKMbL1Wf0SiwYwGFWFq964-Q9pdOtjgWBN87gmgt6jg&s=10" alt="Ancient Egypt">
+             <div class="card-icon"><i class="iconoir-triangle"></i></div>
+             <div class="des-content">
+                <h3>Ancient Egypt</h3>
+                <p>Explore the land of pharaohs, pyramids and eternal mysteries.</p>
+                <a href="history.html">Explore More →</a>
+             </div>
+            </div>
+           <div class="des-card" id="greece">
+             <img src="https://i.pinimg.com/1200x/2e/47/d9/2e47d92694250c42014ee502d444d5f2.jpg" alt="Ancient Greece">
+             <div class="card-icon"><i class="fa-solid fa-landmark"></i></div>
+             <div class="des-content">
+                <h3>Ancient Greece</h3>
+                <p>Discover the birthplace of democracy, philosophy and art.</p>
+                <a href="history.html">Explore More →</a>
+             </div>
+           </div>
+          <div class="des-card" id="rome">
+             <img src="https://i.pinimg.com/1200x/7f/a2/f6/7fa2f6812d9fa9428f9ad3bb6fa9c564.jpg" alt="Roman Empire">
+             <div class="card-icon"><i class="fa-solid fa-monument"></i></div>
+             <div class="des-content">
+               <h3>Roman Empire</h3>
+                <p>Uncover the power, culture and legacy of Rome.</p>
+                <a href="history.html">Explore More →</a>
+             </div>
+            </div>
+           <div class="des-card" id="islamic">
+             <img src="https://i.pinimg.com/736x/ec/29/8b/ec298bd078e31a92b736c81ac013df5b.jpg" alt="Islamic Civilization">
+             <div class="card-icon"><i class="fa-regular fa-moon"></i></div>
+             <div class="des-content">
+             <h3>Islamic Civilization</h3>
+                <p>Explore a golden era of knowledge, science and art.</p>
+                <a href="history.html">Explore More →</a>
+             </div>
+            </div>
+           <div class="des-card" id="mughal">
+             <img src="https://i.pinimg.com/1200x/32/75/2f/32752f11c9ef6e3033b027cf14f93add.jpg" alt="Mughal Empire">
+             <div class="card-icon"><i class="fa-solid fa-mosque"></i> </div>
+             <div class="des-content">
+                <h3>Mughal Empire</h3>
+                <p>Discover the grandeur of the Mughal legacy.</p>
+                <a href="history.html">Explore More →</a>
+              </div>
+            </div>
+            <div class="des-card" id="medieval">
+              <img src="https://i.pinimg.com/1200x/e7/cc/b6/e7ccb6fcbaad1cff8a7e84498a8401e7.jpg" alt="Medieval Europe">
+              <div class="card-icon"><i class="fa-solid fa-chess-rook"></i></div>
+              <div class="des-content">
+               <h3>Medieval Europe</h3>
+               <p>Explore the castles, kingdoms and medieval life.</p>
+               <a href="history.html">Explore More →</a>
+              </div>
+            </div>
+        </div>
+    </section>
+    <!-- civilizations section  -->
+    <section class="civilizations" id="civilizations">
+        <p class="small-section">DISCOVER THE PAST</p>
+        <h2>HISTORICAL DESTINATIONS</h2>
+        <div class="gold-line"></div>
+        <div class="cards">
+           <div class="card">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUKMbL1Wf0SiwYwGFWFq964-Q9pdOtjgWBN87gmgt6jg&s=10" alt="egypt">
+               <div class="card-content">
+                    <span>3100 BC – 30 BC</span>   
+                    <h3>ANCIENT EGYPT</h3>
+                    <p>Discover the pyramids, pharaohs, temples and mysteries of ancient Egypt.</p>
+                    <a href="history.html">Explore More →</a>
+                </div>
+            </div>
+            <div class="card">
+               <img src="https://i.pinimg.com/1200x/7f/a2/f6/7fa2f6812d9fa9428f9ad3bb6fa9c564.jpg" alt="rome">
+                <div class="card-content">
+                    <span>753 BC – 476 AD</span>
+                    <h3>ANCIENT ROME</h3>
+                    <p>Discover the Roman Empire, its architecture, culture and great achievements.</p>
+                    <a href="history.html">Explore More →</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/2e/47/d9/2e47d92694250c42014ee502d444d5f2.jpg" alt="greece">
+                <div class="card-content">
+                    <span>800 BC – 146 BC</span> 
+                    <h3>ANCIENT GREECE</h3>
+                    <p>Explore Greek mythology, philosophy democracy and magnificent temples.</p>
+                    <a href="history.html">Explore More →</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/6e/3b/ad/6e3badbb181dd3e6de8df0f3e80c5582.jpg" alt="valley">
+                <div class="card-content">
+                    <span>2600 BC – 1900 BC</span> 
+                    <h3>INDUS VALLEY</h3>
+                    <p>Learn about ancient cities like Mohenjo-daro and Harappa.</p>
+                    <a href="history.html">Explore More →</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/c1/93/4b/c1934b16c9bb75b8fee2fcd3a90faeb4.jpg" alt="china">
+                <div class="card-content">
+                    <span>Ancient Era</span> 
+                    <h3>ANCIENT CHINA</h3>
+                    <p>Explore Chinese dynasties, inventions traditions and the Great Wall.</p>
+                    <a href="history.html">Explore More →</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/16/bd/6c/16bd6c95867ec18618db8e508877fde1.jpg" alt="mughal">
+                <div class="card-content">
+                    <span>1526 AD – 1857 AD</span>  
+                    <h3>MUGHAL EMPIRE</h3>
+                    <p>Discover the magnificent arts, palaces, gardens and Mughal architecture.</p>
+                    <a href="history.html">Explore More →</a>
+                </div>
+            </div>
+        </div>     
+    </section>
+    <!-- Discover section -->
+    <section class="discover">
+        <p class="small-section">HISTORY IS OUR HERITAGE</p>
+        <h2>THE PAST CONNECTS US TO THE FUTURE</h2>
+        <div class="gold-line"></div>
+        <p>Every monument, artifact and civilization holds a story waiting to be discovered.</p>
+        <a href="gallery.html">Visit Our Gallery →</a>
+    </section>
+    <!-- footer -->
+    <footer>
+        <h2><i class="fa-solid fa-building-columns"></i>HISTORICAL MUSEUM</h2>
+        <p>Discover the past. Be part of history.</p>
+        <div class="footer-links">
+            <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+            <a href="explore.html"><i class="fa-solid fa-globe"></i> Explore</a>
+            <a href="history.html"><i class="fa-solid fa-book-open"></i> History</a>
+            <a href="gallery.html"><i class="fa-regular fa-image"></i> Gallery</a>
+            <a href="contact.html"><i class="fa-regular fa-envelope"></i> Contact</a> 
+        </div>
+        <div class="footer-line"></div>
+        <p class="copyright">
+        © 2026 Historical Museum. All Rights Reserved.          
+        </p>
+    </footer>
+</body>
+</html>

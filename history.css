@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #100903;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+/*main background */
+.main {
+    width: 100%;
+    min-height: 750px;
+    background-image: linear-gradient(rgba(15, 8, 2, 0.25), rgba(15, 8, 2, 0.35)), url("https://i.pinimg.com/736x/28/12/cc/2812cc32be1e809154d727deceb1addb.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 1px solid #a78345;
+    animation: backgroundZoom 12s ease-in-out infinite alternate;
+
+}
+#glass {
+    color: #eac27c;
+    font-size: 16px;
+    padding: 8px;
+    margin-left: 0;
+    width: auto;
+    height: auto;
+    border-left: none;
+    transition: color 0.4s ease;
+}
+#glass:hover {
+    color: #d6ad63;
+    text-shadow: 0 0 12px #ffc45d;
+    cursor: pointer;
+}
+.navbar nav i {
+    padding: 0;
+    margin-right: 6px;
+}
+/* navbar */
+.navbar {
+    width: 100%;
+    min-height: 90px;
+    padding: 15px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(15, 10, 6, 0.75);
+    border-bottom: 1px solid rgba(198,157,83,0.3);
+    animation: slideDown 1s ease;
+
+}
+/* .logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #eac27c;
+    animation: fadeIn 1.5s ease;
+
+}
+.logo span {
+    font-size: 32px;
+}
+.logo h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+    color: #e2c18a;
+}
+/* navigation */
+.navbar nav{
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+.navbar nav a{
+    text-decoration: none;
+    color: #e7c58e;
+    font-size: 13px;
+    transition: color 0.4s ease;
+
+}
+.navbar nav a:hover, .navbar nav .active{
+    color: #d6ad63;
+    text-shadow: 0 0 12px #ffc45d;
+
+}
+.nav-buttons{
+    display: flex;
+    gap: 12px;
+}
+.nav-buttons a {
+    text-decoration: none;
+    padding: 10px 18px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+.login {
+    color: #e2c18a;
+    border: 1px solid #b58b4b;
+}
+.signup {
+    color: #171008;
+    background-color: #c9a15d;
+}
+
+/* hero section */
+.hero {
+    width: 100%;
+    min-height: 535px;
+    padding: 140px 20px 80px;
+    text-align: center;
+}
+.small-heading {
+    color: #d6ad63;
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    font-weight: 800;
+    animation: fadeUp 1s ease;
+}
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 50px;
+    line-height: 1.4;
+    color: #fff4df;
+    animation: fadeUp 1.3s ease;
+}
+.hero h1 span {
+    color: #d6ad63;
+}
+.gold-line,.line {
+    width: 300px;
+    height: 2px;
+    background-color: #c9a15d;
+    margin: 25px auto;
+    animation: lineAppear 1.5s ease;
+}
+.desc {
+    max-width: 700px;
+    margin: auto;
+    color: #d5c8b5;
+    font-size: 14px;
+    line-height: 2;
+    font-weight: 800;
+    letter-spacing: 1px;
+    animation: fadeUp 1.6s ease;
+}
+.hero-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 25px;
+    background-color: #c9a15d;
+    color: #171008;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 30px;
+    transition: background-color 0.4s ease;
+    animation: fadeUp 2s ease;
+    letter-spacing: 1px;
+}
+.hero-btn:hover {
+    background-color: #f0d092;
+}
+/* intro */
+.intro{
+    width: 100%;
+    padding: 90px 20px;
+    text-align: center;
+    animation: fadeUp 1.5s ease;    
+}
+.intro h2,.timeline-section h2,.civilizations h2,.history-end h2 {
+    font-family: 'Cinzel', serif;
+    color: #fff0d5;
+    font-size: 29px;
+}
+.intro h2 span {
+    color: #d6ad63;
+}
+.intro > p {
+    max-width: 750px;
+    margin: auto;
+    color: #bdb1a0;
+    font-size: 13px;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+.small-section{
+    letter-spacing: 1px;
+    max-width: 750px;
+    margin: auto;
+    color: #bdb1a0;
+    font-size: 13px;
+    letter-spacing: 1px;
+    line-height: 2;
+    font-weight: bold;
+}
+/* timeline section */
+.timeline-section{
+    width: 100%;
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #17110b;  
+}
+.timeline {
+    width: 100%;
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.timeline-card {
+    width: 100%;
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    background-color: #21180f;
+    border: 1px solid #5b4529;
+    overflow: hidden;
+    text-align: left;
+    transition: border 0.4s ease;
+    animation: fadeUp 1.5s ease;
+}
+.timeline-card:hover {
+    border: 1px solid #d6ad63;
+}
+.timeline-image {
+    width: 40%;
+    height: 270px;
+    overflow: hidden;
+}
+.timeline-image img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+.timeline-card:hover img {
+    transform: scale(1.06);
+}
+.timeline-content {
+    width: 60%;
+    padding: 30px;
+}
+.date {
+    color: #c9a15d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+.timeline-content h3 {
+    color: #e2c18a;
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    margin: 12px 0;
+}
+.timeline-content p {
+    color: #c3b6a4;
+    font-size: 13px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+}
+.timeline-content a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #d6ad63;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+/*civilizations */
+.civilizations {
+    width: 100%;
+    padding: 85px 6%;
+    text-align: center;
+}
+.cards {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 45px;
+}
+.card {
+    width: 31%;
+    min-width: 250px;
+    background-color: #21180f;
+    border: 1px solid #5b4529;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.4s ease, border 0.4s ease;
+    animation: fadeUp 1.5s ease;
+}
+.card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #d6ad63;
+}
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.card:hover img {
+    transform: scale(1.05);
+}
+.card-content {
+    padding: 22px;
+}
+.card-content h3 {
+    font-family: 'Cinzel', serif;
+    color: #d6ad63;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+.card-content p {
+    color: #c3b6a4;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 65px;
+    letter-spacing: 1px;
+}
+.card-content a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #d6ad63;
+    text-decoration: none;
+    font-size: 12px;
+}
+.history-end {
+    width: 100%;
+    padding: 90px 20px;
+    background-color: #17110b;
+    text-align: center;
+}
+.history-end p {
+    color: #bdb1a0;
+    font-size: 13px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+.history-end a {
+    display: inline-block;
+    padding: 12px 23px;
+    background-color: #c9a15d;
+    color: #171008;
+    text-decoration: none;
+    font-size: 12px;
+    border-radius: 25px;
+    letter-spacing: 1px;
+}
+/*footer */
+footer {
+    width: 100%;
+    padding: 50px 20px 25px;
+    text-align: center;
+    background-color: #0c0906;
+}
+footer h2 {
+    font-family: 'Cinzel', serif;
+    color: #d6ad63;
+    font-size: 21px;
+}
+footer p {
+    color: #bdb1a0;
+    font-size: 12px;
+    margin-top: 15px;
+}
+.footer-links {
+    margin: 25px 0;
+}
+.footer-links a {
+    color: #d6ad63;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 12px;
+}
+.footer-line {
+    width: 80%;
+    height: 1px;
+    background-color: #49371f;
+    margin: 25px auto;
+}
+footer .copyright {
+    color: #817563;
+    font-size: 11px;
+}
+/*animations*/
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes lineAppear {
+    from {
+        width: 0;
+    }
+    to {
+        width: 90px;
+    }
+}
