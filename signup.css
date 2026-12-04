@@ -235,14 +235,14 @@ body {
     justify-content: space-between;
     align-items: center;
     margin: 12px 0;
-    font-size: 8px;
+    font-size: 10px;
     color: #cbb996;
 }
 
 .options input {
-    accent-color: #d9a34f;
+    color: #d9a34f;
     vertical-align: middle;
-     margin: 12px 5px;
+    margin: 12px 5px;
 
 }
 
@@ -266,7 +266,10 @@ button:hover {
     background-position: right;
     box-shadow: 0 0 20px #d69c4d;
 }
-
+button a{
+    text-decoration: none;
+    color: #261506;
+}
 /*or section */
 .or {
     display: flex;
@@ -311,15 +314,13 @@ button:hover {
 }
 
 .google {
-    color: #4285f4;
+    color: #eeb04c;
 }
-
 .facebook {
-    color: #1877f2;
+    color: #eeb04c;
 }
-
 .apple {
-    color: black;
+    color: #eeb04c;
 }
 
 /*account */
@@ -419,5 +420,11 @@ button:hover {
     to {
         opacity: 1;
         transform: translateY(0) scale(1);
+    }
+}
+/* responsive */
+@media screen and (max-width: 727px) {
+    .navbar nav{
+        display: none;
     }
 }
